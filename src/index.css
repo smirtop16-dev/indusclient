@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@theme {
+  --color-graphite: #0b0b0e;
+  --color-surface: #15151b;
+  --color-line: #25252d;
+  --color-violet: #8b5cf6;
+  --color-ink: #f4f4f5;
+  --color-muted: #9b9ba8;
+}
+html, body, #root { height: 100%; margin: 0; }
+body { background: var(--color-graphite); color: var(--color-ink); font-family: "Segoe UI", system-ui, sans-serif; user-select: none; }
+button:focus-visible { outline: 2px solid var(--color-violet); outline-offset: -2px; }

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Indus Client",
+  "version": "0.1.0",
+  "identifier": "com.indusclient.launcher",
+  "build": { "beforeDevCommand": "npm run dev", "devUrl": "http://localhost:1420", "beforeBuildCommand": "npm run build", "frontendDist": "../dist" },
+  "app": {
+    "windows": [{ "title": "Indus Client", "width": 1100, "height": 700, "minWidth": 860, "minHeight": 560, "decorations": false }],
+    "security": { "csp": "default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src ipc: http://ipc.localhost https://github.com https://objects.githubusercontent.com" }
+  },
+  "bundle": { "active": true, "targets": "all", "icon": ["icons/icon.png", "icons/icon.ico"], "createUpdaterArtifacts": true },
+  "plugins": {
+    "updater": {
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDRENzc1NkUyRUU2QTlBREMKUldUY21tcnU0bFozVFJXRTdkcUpZcTRFMjloQ3ZnRDlrRXdKc1NDM1pOaGdsMUZxU004NURYWWgK",
+      "endpoints": ["https://github.com/smirtop16-dev/indusclient/releases/latest/download/latest.json"]
+    }
+  }
+}
